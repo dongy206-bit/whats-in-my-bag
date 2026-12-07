@@ -1,23 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>LAPTOP - MY BAG</title>
-    <link rel="stylesheet" href="bag.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAPTOP - MY BAG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bag.css">
 </head>
 <body>
-    <p><a href="index.html">back to my bag</a></p>
-    <h1>laptop</h1>
 
-    <img src="Laptop.png" alt="Laptop">
+  <p class="back"><a href="index.html">back to my bag</a></p>
 
-    <u1> 
-        <li>Brand name: Apple</li>
-        <li>Material: Aluminum</li>
-        <li>Color: Silver</li>
-        <li>Attachments: Blue sticker</li>
-    </u1>
+  <main class="listing">
 
-    <p><a href="airpods.html">view next object</a></p>
+    <div class="photo">
+      <img src="laptop.png" style="height: 432px; transform: rotate(4deg);" alt="laptop">
+    </div>
+
+    <div class="details">
+      <p class="number">04 / 09 &middot; tech</p>
+      <h1>laptop</h1>
+      <dl class="specs">
+        <dt>Brand</dt>
+        <dd>Apple</dd>
+        <dt>Material</dt>
+        <dd>Aluminum</dd>
+        <dt>Color</dt>
+        <dd>Silver</dd>
+        <dt>Attachments</dt>
+        <dd>Blue sticker</dd>
+      </dl>
+      <nav class="steps">
+        <a href="pencilcase.html">&larr; pencil case</a>
+        <a href="airpods.html">airpods &rarr;</a>
+      </nav>
+    </div>
+
+  </main>
+
 </body>
 </html>
